@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: develop-with-aman-business-os
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.15.0
+      - key: HOST
+        value: 0.0.0.0
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: BACKUP_ENCRYPTION_KEY
+        generateValue: true
+      - key: DB_PATH
+        value: ./data/aman_business_os.db
+      - key: STORAGE_PATH
+        value: ./storage
+      - key: INIT_OWNER_EMAIL
+        value: tysonowner26@gmail.com
+      - key: INIT_OWNER_PASSWORD
+        sync: false

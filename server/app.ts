@@ -25,6 +25,7 @@ export function createApp(options?: {
   const { db, paths } = initDatabase(options?.dbPath, options?.storagePath);
   const app = express();
 
+  app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use((req, res, next) => {
     const reqId = (req.headers['x-request-id'] as string) || crypto.randomUUID();

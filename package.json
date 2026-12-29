@@ -4,6 +4,9 @@
   "private": true,
   "description": "DEVELOP WITH AMAN — Universal AI Business OS Digital Commerce, 3D Experience, CRM & Admin Control Panel",
   "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "scripts": {
     "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
     "dev:server": "tsx watch server/index.ts",
