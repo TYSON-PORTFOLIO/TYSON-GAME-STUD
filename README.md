@@ -1,6 +1,6 @@
 # DEVELOP WITH AMAN — Universal AI Business OS
 
-Complete full-stack **Digital Product & Economic Commerce Platform**, **Real Interactive 3D WebGL Vault**, **Customer Portal**, **CRM Dashboard**, and **RBAC Admin Control Panel** built for **DEVELOP WITH AMAN** (`PATNA MARINDRIVE`).
+Complete full-stack **Digital Product & Economic Commerce Platform**, **Real Interactive 3D WebGL Vault**, **Customer Portal**, **CRM Dashboard**, and **RBAC Admin Control Panel** built for **DEVELOP WITH AMAN** .
 
 ## Business Details Configured
 - **Brand / Business Name:** DEVELOP WITH AMAN
