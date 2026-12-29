@@ -66,8 +66,16 @@ export function createApp(options?: {
   // Attach authenticated session context if cookie present
   app.use(createAuthMiddleware(db));
 
-  // Public uploaded media assets (logos, UPI QR, previews)
+  // Public uploaded media assets (logos, UPI QR, previews) with tracked fallback for default QR
   app.use('/uploads', express.static(paths.publicUploadsDir, { maxAge: '7d' }));
+  app.get('/uploads/owner-upi-qr.png', (_req, res, next) => {
+    const fallbackQr = path.resolve('public', 'assets', 'owner-upi-qr.png');
+    if (fs.existsSync(fallbackQr)) {
+      res.sendFile(fallbackQr);
+      return;
+    }
+    next();
+  });
 
   // Healthcheck
   app.get('/api/health', (_req, res) => {

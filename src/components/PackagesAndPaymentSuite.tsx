@@ -106,7 +106,7 @@ export function PackagesAndPaymentSuite() {
   const brand = bootstrap?.brand;
   const payment = bootstrap?.payment;
   const upiId = payment?.upiId || '8092043236@ybl';
-  const upiQrUrl = payment?.upiQrUrl || '/uploads/owner-upi-qr.png';
+  const upiQrUrl = payment?.upiQrUrl || '/assets/owner-upi-qr.png';
 
   const selectedPkg = PACKAGES.find((p) => p.id === selectedId) || PACKAGES[1];
   const advance40 = Math.round(selectedPkg.price * 0.4);
@@ -386,6 +386,12 @@ export function PackagesAndPaymentSuite() {
                 <img
                   src={upiQrUrl}
                   alt="DEVELOP WITH AMAN Official UPI QR Code"
+                  onError={(e) => {
+                    const img = e.currentTarget;
+                    if (!img.src.endsWith('/assets/owner-upi-qr.png')) {
+                      img.src = '/assets/owner-upi-qr.png';
+                    }
+                  }}
                   className="w-40 h-40 object-contain"
                 />
               </div>

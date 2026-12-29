@@ -72,7 +72,7 @@ const DEFAULT_PAYMENT_SETTINGS = {
   manualUpiEnabled: true,
   upiId: '8092043236@ybl',
   upiDisplayName: 'DEVELOP WITH AMAN',
-  upiQrUrl: '/uploads/owner-upi-qr.png',
+  upiQrUrl: '/assets/owner-upi-qr.png',
   upiInstructions:
     'Pay the exact order total to the verified UPI ID or QR above, enter your 12-digit UTR / Transaction Reference, and optionally attach a screenshot. Access unlocks after authorized payment verification.',
   invoiceAdvanceEnabled: true,

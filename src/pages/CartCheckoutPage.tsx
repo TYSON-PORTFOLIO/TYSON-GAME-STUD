@@ -404,10 +404,16 @@ export function CartCheckoutPage() {
             {/* ALL-DETAILS-DEMO Inspired UPI Module (Copy UPI ID + App Deep-Links + QR + UTR) */}
             {paymentMethod === 'manual_upi' && upiConfigured && (
               <div className="p-4 rounded-xl bg-[#3663D8]/10 border border-[#77BEFF]/30 space-y-3">
-                {payment?.upiQrUrl && (
+                {(payment?.upiQrUrl || upiConfigured) && (
                   <img
-                    src={payment.upiQrUrl}
+                    src={payment?.upiQrUrl || '/assets/owner-upi-qr.png'}
                     alt="Owner UPI QR Code"
+                    onError={(e) => {
+                      const img = e.currentTarget;
+                      if (!img.src.endsWith('/assets/owner-upi-qr.png')) {
+                        img.src = '/assets/owner-upi-qr.png';
+                      }
+                    }}
                     className="w-40 h-40 object-contain mx-auto rounded-xl bg-white p-2"
                   />
                 )}
