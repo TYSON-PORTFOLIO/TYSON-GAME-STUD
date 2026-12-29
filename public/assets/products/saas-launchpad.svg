@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="24" fill="#020612"/>
+  <defs>
+    <radialGradient id="g2" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#77BEFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#g2)"/>
+  <rect x="130" y="84" width="540" height="336" rx="20" fill="#080F1E" stroke="#6366F1" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="130" y="84" width="145" height="336" rx="20" fill="#050A14"/>
+  <rect x="155" y="120" width="95" height="14" rx="7" fill="#77BEFF"/>
+  <rect x="155" y="156" width="84" height="10" rx="5" fill="#334155"/>
+  <rect x="155" y="182" width="92" height="10" rx="5" fill="#334155"/>
+  <rect x="155" y="208" width="76" height="10" rx="5" fill="#334155"/>
+  <rect x="305" y="114" width="160" height="92" rx="14" fill="#0E172A" stroke="#77BEFF" stroke-opacity="0.4"/>
+  <rect x="485" y="114" width="160" height="92" rx="14" fill="#0E172A" stroke="#3663D8" stroke-opacity="0.5"/>
+  <rect x="305" y="226" width="340" height="164" rx="14" fill="#0B1221" stroke="rgba(255,255,255,0.1)"/>
+  <path d="M335 348L405 292L465 322L545 258L615 276" stroke="#77BEFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="545" cy="258" r="7" fill="#00D1FF"/>
+  <text x="400" y="472" text-anchor="middle" fill="#A5B4FC" font-family="monospace" font-size="16" letter-spacing="3">ECONOMIC SAAS LAUNCHPAD • ARCHITECTURE</text>
+</svg>

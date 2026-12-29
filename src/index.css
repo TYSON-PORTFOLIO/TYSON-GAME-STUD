@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --brand-blue: #3663D8;
+    --brand-sky: #77BEFF;
+    --brand-cyan: #00D1FF;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #030712;
+    color: #CBD5E1;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #F8FAFC;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle executive architectural grid */
+.arch-grid-bg {
+  background-color: #030712;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Gradient kicker text */
+.text-brand-gradient {
+  background: linear-gradient(90deg, #60A5FA 0%, #77BEFF 55%, #38BDF8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle outlined architectural numerals */
+.text-outline-display {
+  -webkit-text-stroke: 1px rgba(148, 163, 184, 0.28);
+  color: transparent;
+  transition: color 0.25s ease, -webkit-text-stroke-color 0.25s ease;
+}
+
+.text-outline-display:hover {
+  color: #F8FAFC;
+  -webkit-text-stroke-color: #F8FAFC;
+}
+
+/* Refined elevated dark card with subtle hairline border & crisp hover */
+.card-gradient-frame {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.72) 0%, rgba(7, 11, 20, 0.92) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 14px;
+  position: relative;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-gradient-frame:hover {
+  border-color: rgba(119, 190, 255, 0.45);
+  box-shadow: 0 12px 36px -12px rgba(54, 99, 216, 0.25);
+}
+
+/* Signature double-ring circular CTA button */
+.btn-circle-ring {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 9999px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(15, 23, 42, 0.45);
+  color: #F8FAFC;
+  transition: all 0.25s ease;
+}
+
+.btn-circle-ring::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 9999px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  pointer-events: none;
+  transition: border-color 0.25s ease;
+}
+
+.btn-circle-ring:hover {
+  border-color: #77BEFF;
+  color: #77BEFF;
+}
+
+.btn-circle-ring:hover::after {
+  border-color: rgba(119, 190, 255, 0.45);
+}
+
+/* Pill primary button */
+.btn-pill-gradient {
+  background: linear-gradient(135deg, #2563EB 0%, #38BDF8 100%);
+  color: #FFFFFF;
+  border-radius: 9999px;
+  box-shadow: 0 6px 20px -6px rgba(56, 189, 248, 0.45);
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.btn-pill-gradient:hover {
+  filter: brightness(1.08);
+}
+
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

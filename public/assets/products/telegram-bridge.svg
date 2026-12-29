@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="24" fill="#020B0A"/>
+  <defs>
+    <radialGradient id="g3" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#00E6A0" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#g3)"/>
+  <rect x="145" y="130" width="175" height="230" rx="18" fill="#071514" stroke="#00E6A0" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="480" y="130" width="175" height="230" rx="18" fill="#071514" stroke="#77BEFF" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M320 210H480" stroke="#00E6A0" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M320 280H480" stroke="#77BEFF" stroke-width="3"/>
+  <circle cx="400" cy="245" r="42" fill="#030D0C" stroke="#00E6A0" stroke-width="2.5"/>
+  <path d="M385 245L396 256L417 233" stroke="#00E6A0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="472" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="16" letter-spacing="3">TELEGRAM LEAD &amp; WEBHOOK BRIDGE • PIPELINE</text>
+</svg>
