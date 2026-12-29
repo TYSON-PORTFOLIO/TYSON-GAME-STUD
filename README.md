@@ -4,8 +4,7 @@ Complete full-stack **Digital Product & Economic Commerce Platform**, **Real Int
 
 ## Business Details Configured
 - **Brand / Business Name:** DEVELOP WITH AMAN
-- **Description / Category:** DIGITAL PRODUCT • ECONOMIC
-- **Location:** PATNA MARINDRIVE
+- **Description / Category:** DIGITAL PRODUCT • ECONOMI
 - **Phone / WhatsApp:** `+9180920433236`
 - **Email:** `tysonowner26@gmail.com`
 - **Channels:** YouTube (`@DEVELOPWITHAMAN` & `@makewithaman-w7r`), Telegram (`https://t.me/pluginxpertcode`), Website (`https://www.tyson.com`)
@@ -36,12 +35,6 @@ Complete full-stack **Digital Product & Economic Commerce Platform**, **Real Int
    ```bash
    npm test
    ```
-
-## Owner Admin & CRM Access
-1. Visit `/account` and sign in with your initial owner credentials (`tysonowner26@gmail.com` / configured `INIT_OWNER_PASSWORD`, default dev fallback `AmanOwner@2026!ChangeMe` — **change immediately**).
-2. Enable **2FA / TOTP MFA** directly on `/account`.
-3. Open `/admin` to manage Products, Selling Controls, Digital Product Files, Manual UPI ID & QR Code, Leads Pipeline, Customers, Orders, Refunds, Expenses, Support Tickets, Customizations, Staff Roles, Backups, and Exports.
-4. Click **"How This System Works"** inside any Admin/CRM tab for the complete 16-point operational guide.
 
 ## Production Hosting Requirements
 - **Runtime:** Node.js 22.13+ or 24+/26+ (with `node:sqlite` support)
